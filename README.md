@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Eugene
 
-<!--
-**evhandel/evhandel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer based in Tbilisi, Georgia. My core stack is React and TypeScript, but I'm comfortable picking up unfamiliar tools when the task calls for it.
 
-Here are some ideas to get you started:
+### Kart Racing Project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A hobby that turned into a full solo project:
+
+- **[wroomz-frontend](https://github.com/evhandel/wroomz-frontend), [wroomz-backend](https://github.com/evhandel/wroomz-backend)** — admin panel for race management, telemetry upload, and a public viewer with lap comparisons and analytics
+- **[wrooomz-led-traffic-light](https://github.com/evhandel/wrooomz-led-traffic-light)** — ESP32-based track light indicator (C++), communicating with the server via WebSocket
+
+### Contact
+
+evhandel@gmail.com · [LinkedIn](https://linkedin.com/in/eugene-gendel-26611488)
